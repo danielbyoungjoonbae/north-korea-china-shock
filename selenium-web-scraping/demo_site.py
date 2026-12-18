@@ -1,4 +1,4 @@
-"""Local fictional firm directory for browser-automation examples."""
+"""Local example firm directory for browser-automation examples."""
 from contextlib import contextmanager
 from html import escape
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -30,7 +30,7 @@ def page(title, body):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><style>{STYLE}</style></head><body>
-<main><header><h1>{escape(title)}</h1><p>Fictional records for a Selenium example.</p></header>
+<main><header><h1>{escape(title)}</h1><p>Publicly documented factory names and synthetic report values for a Selenium example.</p></header>
 {body}</main></body></html>"""
 
 
