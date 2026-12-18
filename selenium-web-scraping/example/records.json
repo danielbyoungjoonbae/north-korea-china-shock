@@ -1,0 +1,7 @@
+[
+  {"id": "aster", "name": "Aster Tools", "category": "Tools", "has_reports": true, "has_download": true, "records": [[2022, 18], [2023, 25], [2024, 31]]},
+  {"id": "aster-east", "name": "Aster Tools East", "category": "Tools", "has_reports": true, "has_download": true, "records": [[2022, 12], [2023, 19], [2024, 20]]},
+  {"id": "oneil", "name": "O'Neil Design", "category": "Design", "has_reports": true, "has_download": true, "records": [[2022, 8], [2023, 13], [2024, 17]]},
+  {"id": "juniper", "name": "Juniper Works", "category": "Services", "has_reports": false, "has_download": false, "records": []},
+  {"id": "pine", "name": "Pine Workshop", "category": "Crafts", "has_reports": true, "has_download": false, "records": [[2022, 7], [2023, 10], [2024, 11]]}
+]
