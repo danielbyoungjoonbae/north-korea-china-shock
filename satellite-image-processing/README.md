@@ -2,8 +2,6 @@
 
 Examples of extracting, preprocessing, and summarizing satellite imagery and gridded environmental data with Google Earth Engine and Python. Each workflow accepts an arbitrary user-supplied polygon layer. The offline example uses three fictional regions with invented observations.
 
-![Seven processing outputs for fictional regions, showing zero and fully masked observations](example/workflow_preview.png)
-
 ## Workflows and data sources
 
 | Workflow | Operations | Original data source |
