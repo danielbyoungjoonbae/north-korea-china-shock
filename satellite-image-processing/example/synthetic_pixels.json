@@ -1,0 +1,8 @@
+{
+  "description": "Fictional equal-size regions; invented raw values for a small offline demonstration.",
+  "regions": [
+    {"region_id":"A","nighttime":[0,5,12,25],"ndvi":[2000,4000,6000,8000],"landcover":[1,12,14,13],"aod":[100,200,300],"elevation":[100,150,240],"temperature":[281,286,290],"landsat":[[12000,14000,13000,21000,17000,15000],[13000,14500,13500,22000,17500,15500],[null,null,null,null,null,null]]},
+    {"region_id":"B","nighttime":[0,0,0,0],"ndvi":[1000,2000,3000,null],"landcover":[1,2,5,12],"aod":[300,null,500],"elevation":[310,410,520],"temperature":[279,282,285],"landsat":[[10000,11000,12000,17000,15000,13000],[18000,19000,20000,22000,21000,19500]]},
+    {"region_id":"C","nighttime":[null,null,null,null],"ndvi":[null,null,null,null],"landcover":[null,null,null,null],"aod":[null,null,null],"elevation":[null,null,null],"temperature":[null,null,null],"landsat":[[null,null,null,null,null,null]]}
+  ]
+}
